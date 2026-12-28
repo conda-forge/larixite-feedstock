@@ -1,5 +1,5 @@
 {% set name = "larixite" %}
-{% set version = "2026.1.0" %}
+{% set version = "2026.2.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/larixite-{{ version }}.tar.gz
-  sha256: ba1dd68b76f181f5a0a547fda9eb4dc06fe61e40c4bbf25f513ff30ede0b68e8
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/larixite-{{ version }}.tar.gz
+  sha256: 0e89a96f7af1981c5f0532a0b708e8dae644e5fa09f947e32174216eaaddf124
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
