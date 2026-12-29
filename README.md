@@ -191,4 +191,5 @@ Feedstock Maintainers
 
 * [@maurov](https://github.com/maurov/)
 * [@mrakitin](https://github.com/mrakitin/)
+* [@newville](https://github.com/newville/)
 
